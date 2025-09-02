@@ -1,0 +1,10 @@
+[project]
+name = "feast-spark-materialisation"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "feast[aws,gcp,grpcio,postgres]==0.51.0",
+    "pyspark==3.5.5",
+]
